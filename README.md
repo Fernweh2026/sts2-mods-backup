@@ -1,6 +1,6 @@
 # Slay the Spire 2 mods 备份
 
-mods 文件夹的定期自动备份。zip 体积较大，作为 **Release 附件** 保存；仓库里只提交文件清单（`manifest.json`）和备份历史（`history.csv`）。
+mods 文件夹的备份（手动触发，脚本只新增、不删除旧备份）。zip 体积较大，作为 **Release 附件** 保存；仓库里只提交文件清单（`manifest.json`）和备份历史（`history.csv`）。
 
 - 最近备份：2026-12-02 14:48
 - 当前文件数：826
